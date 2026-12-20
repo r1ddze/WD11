@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лабораторные работы — Web Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#top"><span class="brand-mark">W</span> webfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Открыть меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#top">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="#works">Лабораторные работы</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+    <section class="intro">
+      <div class="container">
+        <p class="eyebrow">ПОРТФОЛИО · WEB DEVELOPMENT</p>
+        <h1>Лабораторные <span>работы</span></h1>
+        <p class="intro-text">Практические задания по HTML, CSS и JavaScript — от базовой разметки до интерактивных веб-страниц.</p>
+      </div>
+    </section>
+
+    <section id="works" class="works-section">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">МОИ ПРОЕКТЫ</p><h2>Выполненные работы</h2></div>
+          <p class="section-note">Переключайтесь между слайдами, чтобы посмотреть описание и открыть проект.</p>
+        </div>
+
+        <div id="workCarousel" class="carousel slide portfolio-carousel" data-bs-interval="false">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="work-slide">
+                <div class="work-number">01</div>
+                <div class="work-content"><span class="work-type">HTML · ОСНОВЫ</span><h3>Лабораторная работа №1</h3><p>Знакомство с основами HTML: структура документа, заголовки, текстовые блоки, списки и изображения. В индивидуальной части создана отдельная тематическая веб-страница.</p><div class="work-links"><a href="https://r1ddze.github.io/main_wd1/" target="_blank" rel="noopener">Основное задание <span>↗</span></a><a href="https://r1ddze.github.io/ind_wd1/" target="_blank" rel="noopener">Индивидуальное задание <span>↗</span></a></div></div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="work-slide"><div class="work-number">02</div><div class="work-content"><span class="work-type">HTML · ТАБЛИЦЫ И БЛОКИ</span><h3>Лабораторная работа №2</h3><p>Практика структурирования информации с помощью HTML: создание таблиц, блоков и содержательных элементов страницы. Дополнительное задание закрепляет работу с разметкой.</p><div class="work-links"><a href="https://r1ddze.github.io/main_wd2/" target="_blank" rel="noopener">Основное задание <span>↗</span></a><a href="https://r1ddze.github.io/dop_wd2/" target="_blank" rel="noopener">Дополнительное задание <span>↗</span></a></div></div></div>
+            </div>
+            <div class="carousel-item">
+              <div class="work-slide"><div class="work-number">03</div><div class="work-content"><span class="work-type">CSS · СЕЛЕКТОРЫ</span><h3>Лабораторная работа №4</h3><p>Оформление веб-страницы с помощью CSS: применение селекторов, настройка внешнего вида элементов и разделение структуры документа и его стилей.</p><div class="work-links"><a href="https://r1ddze.github.io/main-web-design-lab4/" target="_blank" rel="noopener">Открыть работу <span>↗</span></a><a href="https://r1ddze.github.io/portfolio-web-design-lab4/" target="_blank" rel="noopener">Индивидуальная часть <span>↗</span></a></div></div></div>
+            </div>
+            <div class="carousel-item">
+              <div class="work-slide"><div class="work-number">04</div><div class="work-content"><span class="work-type">CSS · FLEXBOX</span><h3>Лабораторная работа №5</h3><p>Расположение элементов с помощью Flexbox и CSS-позиционирования. Работа помогает освоить гибкие контейнеры, выравнивание и управление расположением блоков.</p><div class="work-links"><a href="https://r1ddze.github.io/main-wd-lab5/" target="_blank" rel="noopener">Открыть работу <span>↗</span></a><a href="https://r1ddze.github.io/portfolio-web-design-lab5-flexbox/" target="_blank" rel="noopener">Индивидуальная часть <span>↗</span></a></div></div></div>
+            </div>
+            <div class="carousel-item">
+              <div class="work-slide"><div class="work-number">05</div><div class="work-content"><span class="work-type">CSS · GRID</span><h3>Лабораторная работа №6</h3><p>Создание макета с помощью CSS Grid: организация строк и столбцов, размещение элементов по областям и построение целостной композиции страницы.</p><div class="work-links"><a href="https://r1ddze.github.io/main_wd6/" target="_blank" rel="noopener">Открыть работу <span>↗</span></a></div></div></div>
+            </div>
+            <div class="carousel-item">
+              <div class="work-slide"><div class="work-number">06</div><div class="work-content"><span class="work-type">JAVASCRIPT · ОСНОВЫ</span><h3>Лабораторная работа №7</h3><p>Практические задания на JavaScript: функции, переменные, строки, числа, массивы и объекты. Закрепление базового синтаксиса и основных операций языка.</p><div class="work-links"><a href="https://r1ddze.github.io/web-design-7/" target="_blank" rel="noopener">Открыть работу <span>↗</span></a></div></div></div>
+            </div>
+            <div class="carousel-item">
+              <div class="work-slide"><div class="work-number">07</div><div class="work-content"><span class="work-type">JAVASCRIPT · DOM</span><h3>Лабораторная работа №8</h3><p>Работа с DOM: поиск и изменение элементов страницы, обработка пользовательских событий и создание интерактивного списка задач.</p><div class="work-links"><a href="https://r1ddze.github.io/main_wd8/" target="_blank" rel="noopener">Открыть работу <span>↗</span></a></div></div></div>
+            </div>
+            <div class="carousel-item">
+              <div class="work-slide"><div class="work-number">08</div><div class="work-content"><span class="work-type">JAVASCRIPT · ASYNC</span><h3>Лабораторная работа №9</h3><p>Изучение асинхронного JavaScript: работа с Promise, async/await и получение данных с помощью Fetch API.</p><div class="work-links"><a href="https://r1ddze.github.io/WD-9/" target="_blank" rel="noopener">Открыть работу <span>↗</span></a></div></div></div>
+            </div>
+            <div class="carousel-item">
+              <div class="work-slide"><div class="work-number">09</div><div class="work-content"><span class="work-type">JAVASCRIPT · JQUERY</span><h3>Лабораторная работа №10</h3><p>Знакомство с библиотекой jQuery: выбор элементов, изменение содержимого и стилей, обработка событий и взаимодействие с формами.</p><div class="work-links"><a href="https://r1ddze.github.io/main_wd10/" target="_blank" rel="noopener">Открыть работу <span>↗</span></a></div></div></div>
+            </div>
+            <div class="carousel-item">
+              <div class="work-slide"><div class="work-number">10</div><div class="work-content"><span class="work-type">ВЕБ-РАЗРАБОТКА</span><h3>Лабораторная работа №11</h3><p>Практическая работа по веб-разработке. Подробности реализации и результат можно посмотреть на опубликованной странице проекта.</p><div class="work-links"><a href="https://r1ddze.github.io/main_wd11/" target="_blank" rel="noopener">Открыть работу <span>↗</span></a></div></div></div>
+            </div>
+          </div>
+          <div class="carousel-footer">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#workCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Работа 1"></button>
+              <button type="button" data-bs-target="#workCarousel" data-bs-slide-to="1" aria-label="Работа 2"></button>
+              <button type="button" data-bs-target="#workCarousel" data-bs-slide-to="2" aria-label="Работа 4"></button>
+              <button type="button" data-bs-target="#workCarousel" data-bs-slide-to="3" aria-label="Работа 5"></button>
+              <button type="button" data-bs-target="#workCarousel" data-bs-slide-to="4" aria-label="Работа 6"></button>
+              <button type="button" data-bs-target="#workCarousel" data-bs-slide-to="5" aria-label="Работа 7"></button>
+              <button type="button" data-bs-target="#workCarousel" data-bs-slide-to="6" aria-label="Работа 8"></button>
+              <button type="button" data-bs-target="#workCarousel" data-bs-slide-to="7" aria-label="Работа 9"></button>
+              <button type="button" data-bs-target="#workCarousel" data-bs-slide-to="8" aria-label="Работа 10"></button>
+              <button type="button" data-bs-target="#workCarousel" data-bs-slide-to="9" aria-label="Работа 11"></button>
+            </div>
+            <div class="slide-controls"><button class="slide-arrow" type="button" data-bs-target="#workCarousel" data-bs-slide="prev" aria-label="Предыдущая работа">←</button><button class="slide-arrow" type="button" data-bs-target="#workCarousel" data-bs-slide="next" aria-label="Следующая работа">→</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container">© 2026 · Портфолио лабораторных работ</div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
